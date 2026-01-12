@@ -1,50 +1,126 @@
-# Welcome to your Expo app 👋
+# 🏒 Faceoff - NHL Card Battle Game
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile card battle game featuring real NHL players and stats. Challenge your friends in pass-and-play mode with poker-style gameplay mechanics!
 
-## Get started
+## 🎮 Features
 
-1. Install dependencies
+- **Three Game Modes**
+  - **Goals Mode**: Battle with skaters based on total goals scored
+  - **Points Mode**: Compare skaters by total points (goals + assists)
+  - **Wins Mode**: Face off with goalies based on win records
 
-   ```bash
-   npm install
-   ```
+- **Poker-Style Gameplay**
+  - Reveal team logos first before committing
+  - One-time card swap option for strategic play
+  - Animated card reveals and celebrations
 
-2. Start the app
+- **Real NHL Data**
+  - Live player stats from NHL API
+  - 25+ players per game mode
+  - Current season headshots and team logos
 
-   ```bash
-   npx expo start
-   ```
+- **Polished Animations**
+  - Smooth fade-in transitions
+  - Winning card highlight with green glow
+  - Confetti celebration on wins
+  - Scale animations for card reveals
 
-In the output, you'll find options to open the app in a
+## 📱 Screenshots
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+[Add screenshots here]
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🚀 Getting Started
 
-## Get a fresh project
+### Prerequisites
 
-When you're ready, run:
+- Node.js (v16 or higher)
+- npm or yarn
+- Expo Go app on your phone (for testing)
 
+### Installation
+
+1. Clone the repository
 ```bash
-npm run reset-project
+   git clone https://github.com/faha0009/NHL-Card-Game.git
+   cd NHL-Card-Game
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Install dependencies
+```bash
+   npm install
+```
 
-## Learn more
+3. Start the app
+```bash
+   npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Scan the QR code with:
+   - **iOS**: Camera app
+   - **Android**: Expo Go app
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🎯 How to Play
 
-## Join the community
+1. **Choose a game mode** - Select Goals, Points, or Wins
+2. **Reveal teams** - See which team each player belongs to
+3. **Swap cards (optional)** - Each player gets one chance to swap their card
+4. **Flip cards** - Reveal the players and their stats
+5. **Winner declared** - Highest stat wins the round!
+6. **Next round** - Keep playing and track your score
 
-Join our community of developers creating universal apps.
+## 🛠️ Built With
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- **React Native** - Mobile framework
+- **Expo** - Development platform
+- **TypeScript** - Type-safe JavaScript
+- **NHL API** - Real-time player statistics
+- **react-native-confetti-cannon** - Celebration animations
+
+## 📁 Project Structure
+```
+Faceoff/
+├── app/                    # Main app navigation
+├── src/
+│   ├── screens/           # Game and home screens
+│   ├── services/          # NHL API integration
+│   ├── components/        # Reusable components
+│   └── utils/             # Helper functions
+├── assets/                # Images and icons
+└── README.md
+```
+
+## 🎨 Game Modes
+
+| Mode | Player Type | Stat Compared |
+|------|-------------|---------------|
+| Goals | Skaters | Total Goals |
+| Points | Skaters | Total Points |
+| Wins | Goalies | Total Wins |
+
+## 🔮 Future Features
+
+- [ ] Best of X rounds mode
+- [ ] Sound effects
+- [ ] End game summary screen
+- [ ] Player stats history
+- [ ] Online multiplayer
+- [ ] Team-based tournaments
+
+## 👨‍💻 Author
+
+**Jason Faha**
+- GitHub: [@faha0009](https://github.com/faha0009)
+
+## 📄 License
+
+This project is for educational purposes.
+
+## 🙏 Acknowledgments
+
+- NHL API for providing player statistics
+- Expo team for the amazing development platform
+- React Native community
+
+---
+
+Made with ❤️ and 🏒
